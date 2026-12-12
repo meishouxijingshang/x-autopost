@@ -1,22 +1,31 @@
 """
 X 自動投稿スクリプト
 - posts/YYYY-MM-DD.txt から、その日の投稿を読み込む（"---" の行で区切る）
-- 投稿枠: 8時, 10時, 12時, 18時, 21時（日本時間）
-- 各枠の中で「分」をランダムに決めて、その時刻まで待ってから投稿する
+- 投稿枠: 8時, 10時, 12時, 18時, 21時（日本時間）。各枠の中の「分」はランダム
 - 確認用Issueで「OK」とコメントされた内容だけを投稿する
+
+GitHubの定期実行(cron)は数時間遅れることがあるため、時刻どおりに投稿できるよう
+「次の投稿時刻まで待って投稿 → 6時間近くたったら自分自身を起動し直す」
+というリレー方式で動く。cronは、リレーが途切れたときの再開用。
 """
+import hashlib
+import json
 import os
-import random
+import subprocess
 import sys
 import time
 import unicodedata
 from datetime import datetime, timedelta
-from pathlib import Path
 from zoneinfo import ZoneInfo
 
 JST = ZoneInfo("Asia/Tokyo")
 SLOT_HOURS = [8, 10, 12, 18, 21]  # 1番目〜5番目の投稿に対応
-DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
+RUN_BUDGET = timedelta(minutes=330)  # 1回の実行で待てる時間（GitHubの上限は6時間）
+LATE_LIMIT = timedelta(minutes=45)   # 予定時刻からこれ以上遅れた枠は投稿しない
+
+
+def env_true(name: str) -> bool:
+    return os.environ.get(name, "").lower() in ("1", "true", "yes")
 
 
 def x_weight(text: str) -> int:
@@ -30,71 +39,64 @@ def parse_posts(raw: str) -> list[str]:
     return [p for p in posts if p]
 
 
-def main() -> int:
+def planned_time(date: datetime, hour: int) -> datetime:
+    """その日・その枠の投稿時刻（分・秒はランダムだが、何度計算しても同じになる）"""
+    seed = int(hashlib.sha256(f"{date:%Y-%m-%d}-{hour}".encode()).hexdigest(), 16)
+    return date.replace(hour=hour, minute=seed % 60, second=(seed // 60) % 60,
+                        microsecond=0)
+
+
+def slot_marks(date_str: str, hour: int):
+    return (f"✅ {hour}時台に投稿しました", f"⏭️ {hour}時台の投稿")
+
+
+def already_handled(date_str: str, hour: int) -> bool:
     import ghapi
+    issue = ghapi.find_issue(date_str)
+    if not issue:
+        return False
+    marks = slot_marks(date_str, hour)
+    return any(m in c["body"] for c in ghapi.comments(issue["number"]) for m in marks)
 
-    # どの投稿枠かを決める
-    # 1) 手動実行で枠が指定されていればそれを使う
-    # 2) 定期実行なら、起動したcron（UTC）から枠を決める（起動が遅れても枠がずれない）
-    # 3) どちらもなければ、今の時刻+20分で判定
-    now = datetime.now(JST)
-    cron = os.environ.get("CRON_SCHEDULE", "").strip()
-    forced = os.environ.get("SLOT_HOUR", "").strip()
-    if forced:
-        hour = int(forced)
-    elif cron:
-        hour = (int(cron.split()[1]) + 9 + 1) % 24  # 15分前起動ぶん +1時間
-    else:
-        hour = (now + timedelta(minutes=20)).hour
-    if hour not in SLOT_HOURS:
-        print(f"投稿枠の時間ではありません（{hour}時, 現在 {now:%H:%M} JST）")
-        return 0
+
+def post_slot(date_str: str, hour: int, dry_run: bool) -> None:
+    """1つの枠を投稿する（未承認・投稿文なし・投稿済みならスキップ）"""
+    import ghapi
     slot = SLOT_HOURS.index(hour)
-    date_str = os.environ.get("POST_DATE", "").strip() or now.strftime("%Y-%m-%d")
-    probe = now.replace(hour=hour, minute=0, second=0, microsecond=0)
-
-    # 分・秒をランダムに決めて待つ
-    target = probe.replace(minute=random.randint(0, 59),
-                           second=random.randint(0, 59))
-    if os.environ.get("NO_WAIT", "").lower() in ("1", "true", "yes"):
-        target = datetime.now(JST)
-    print(f"{date_str} 枠{slot + 1}（{probe.hour}時台）→ {target:%H:%M:%S} に投稿予定")
-    wait = (target - datetime.now(JST)).total_seconds()
-    if wait > 0 and not DRY_RUN:
-        time.sleep(wait)
-
-    # 待機中の編集・承認も反映するため、投稿直前に最新の内容と承認を確認
     raw = ghapi.get_file(f"posts/{date_str}.txt")
     if raw is None:
         print(f"posts/{date_str}.txt がありません")
-        return 0
+        return
     posts = parse_posts(raw)
     if slot >= len(posts):
-        print(f"{slot + 1} 番目の投稿がないためスキップします")
-        return 0
+        print(f"{date_str} の {slot + 1} 番目の投稿がないためスキップします")
+        return
     text = posts[slot]
 
     issue = ghapi.find_issue(date_str)
     h = ghapi.content_hash(raw)
     if not issue or not ghapi.is_approved(ghapi.comments(issue["number"]), h):
-        print("未承認のためスキップします")
-        if issue and not DRY_RUN:
+        print(f"{date_str} {hour}時台：未承認のためスキップします")
+        if issue and not dry_run:
             ghapi.comment(issue["number"],
-                          f"⏭️ {probe.hour}時台の投稿は、OKがなかったためスキップしました。")
-        return 0
+                          f"⏭️ {hour}時台の投稿は、OKがなかったためスキップしました。")
+        return
 
-    done_mark = f"✅ {hour}時台に投稿しました"
+    done_mark = slot_marks(date_str, hour)[0]
     if any(done_mark in c["body"] for c in ghapi.comments(issue["number"])):
-        print("この枠はすでに投稿済みのため、スキップします")
-        return 0
+        print(f"{date_str} {hour}時台：すでに投稿済みです")
+        return
 
     if x_weight(text) > 280:
         print(f"文字数オーバーです（全角約140字まで）:\n{text}")
-        return 1
+        if not dry_run:
+            ghapi.comment(issue["number"],
+                          f"⚠️ {hour}時台の投稿は文字数オーバーのため投稿できませんでした。")
+        return
 
-    if DRY_RUN:
-        print(f"[テストモード] 承認済み。投稿予定の文:\n{text}")
-        return 0
+    if dry_run:
+        print(f"[テストモード] {date_str} {hour}時台・承認済み。投稿予定の文:\n{text}")
+        return
 
     import tweepy
     client = tweepy.Client(
@@ -106,10 +108,71 @@ def main() -> int:
     res = client.create_tweet(text=text)
     url = f"https://x.com/i/web/status/{res.data['id']}"
     print(f"投稿しました: {url}")
-    ghapi.comment(issue["number"], f"✅ {probe.hour}時台に投稿しました: {url}")
+    ghapi.comment(issue["number"], f"{done_mark}: {url}")
     if slot == min(len(posts), len(SLOT_HOURS)) - 1:
         ghapi.close_issue(issue["number"])
-    return 0
+
+
+def next_slot(now: datetime, handled: set):
+    """まだ処理していない、次の投稿枠（日付, 時, 予定時刻）"""
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    for d in (today, today + timedelta(days=1)):
+        for hour in SLOT_HOURS:
+            t = planned_time(d, hour)
+            key = (f"{d:%Y-%m-%d}", hour)
+            if key in handled or t < now - LATE_LIMIT:
+                continue
+            if t <= now + timedelta(minutes=1) and already_handled(*key):
+                handled.add(key)
+                continue
+            return key[0], hour, t
+    return None
+
+
+def relaunch() -> None:
+    """自分自身（このワークフロー）をもう一度起動する"""
+    workflow = os.environ.get("WORKFLOW_FILE", "x-post.yml")
+    r = subprocess.run(["gh", "workflow", "run", workflow, "--ref", "main"],
+                       capture_output=True, text=True)
+    print("次のリレーを起動しました" if r.returncode == 0 else f"リレー起動に失敗: {r.stderr}")
+
+
+def run_relay() -> int:
+    start = datetime.now(JST)
+    deadline = start + RUN_BUDGET
+    handled: set = set()
+    while True:
+        now = datetime.now(JST)
+        nxt = next_slot(now, handled)
+        if nxt is None or nxt[2] > deadline:
+            wait = (deadline - now).total_seconds()
+            if nxt:
+                print(f"次の投稿は {nxt[0]} {nxt[2]:%H:%M:%S}。{deadline:%H:%M} にリレーします")
+            if wait > 0:
+                time.sleep(wait)
+            relaunch()
+            return 0
+        date_str, hour, t = nxt
+        print(f"次の投稿: {date_str} {hour}時台 → {t:%H:%M:%S} に投稿予定")
+        wait = (t - datetime.now(JST)).total_seconds()
+        if wait > 0:
+            time.sleep(wait)
+        if not already_handled(date_str, hour):
+            try:
+                post_slot(date_str, hour, dry_run=False)
+            except Exception as e:  # 1つの枠の失敗でリレーを止めない
+                print(f"{date_str} {hour}時台でエラー: {e}")
+        handled.add((date_str, hour))
+
+
+def main() -> int:
+    test_slot = os.environ.get("TEST_SLOT", "").strip()
+    if test_slot and test_slot != "none":
+        # 手動テスト：指定した枠をすぐに処理する（リレーはしない）
+        date_str = os.environ.get("POST_DATE", "").strip() or f"{datetime.now(JST):%Y-%m-%d}"
+        post_slot(date_str, int(test_slot), dry_run=env_true("DRY_RUN"))
+        return 0
+    return run_relay()
 
 
 if __name__ == "__main__":

@@ -1,38 +1,37 @@
 name: X auto post
 
+# 投稿のしくみ（リレー方式）
+# - 実行中は次の投稿時刻まで待って投稿し、約5時間半たったら自分自身を起動し直す
+# - GitHubの定期実行(cron)は数時間遅れることがあるため、cronと投稿文の追加(push)は
+#   リレーが途切れたときの再開用にだけ使う
 on:
+  push:
+    paths:
+      - "posts/**"
   schedule:
-    # 各投稿枠の15分前（日本時間）に起動 → スクリプト内でランダムな分まで待機
-    # GitHubの時刻はUTC（日本時間 -9時間）
-    - cron: "45 22 * * *"  # JST 7:45  → 8時台に投稿
-    - cron: "45 0 * * *"   # JST 9:45  → 10時台に投稿
-    - cron: "45 2 * * *"   # JST 11:45 → 12時台に投稿
-    - cron: "45 8 * * *"   # JST 17:45 → 18時台に投稿
-    - cron: "45 11 * * *"  # JST 20:45 → 21時台に投稿
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: "テストモード（投稿しない）"
-        type: boolean
-        default: true
-      slot_hour:
-        description: "投稿枠（8/10/12/18/21）"
+      test_slot:
+        description: "テスト：すぐに処理する投稿枠（none = 通常のリレー運転）"
         type: choice
-        options: ["8", "10", "12", "18", "21"]
-        default: "8"
+        options: ["none", "8", "10", "12", "18", "21"]
+        default: "none"
       post_date:
-        description: "投稿文の日付（YYYY-MM-DD、空なら今日）"
+        description: "テスト：投稿文の日付（YYYY-MM-DD、空なら今日）"
         type: string
         default: ""
-      no_wait:
-        description: "ランダムな分まで待たずにすぐ実行"
+      dry_run:
+        description: "テスト：投稿せずに内容だけ確認する"
         type: boolean
         default: true
 
 permissions:
   contents: read
   issues: write
+  actions: write
 
+# 同時に動くのは1つだけ（二重投稿防止）
 concurrency:
   group: x-post
   cancel-in-progress: false
@@ -40,7 +39,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -49,11 +48,11 @@ jobs:
       - run: pip install tweepy
       - run: python post.py
         env:
-          DRY_RUN: ${{ inputs.dry_run || 'false' }}
-          CRON_SCHEDULE: ${{ github.event.schedule }}
-          SLOT_HOUR: ${{ inputs.slot_hour }}
+          TEST_SLOT: ${{ inputs.test_slot }}
           POST_DATE: ${{ inputs.post_date }}
-          NO_WAIT: ${{ inputs.no_wait || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          WORKFLOW_FILE: x-post.yml
+          GH_TOKEN: ${{ github.token }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}

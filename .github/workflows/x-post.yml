@@ -12,13 +12,30 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "テストモード（待機・投稿しない）"
+        description: "テストモード（投稿しない）"
+        type: boolean
+        default: true
+      slot_hour:
+        description: "投稿枠（8/10/12/18/21）"
+        type: choice
+        options: ["8", "10", "12", "18", "21"]
+        default: "8"
+      post_date:
+        description: "投稿文の日付（YYYY-MM-DD、空なら今日）"
+        type: string
+        default: ""
+      no_wait:
+        description: "ランダムな分まで待たずにすぐ実行"
         type: boolean
         default: true
 
 permissions:
   contents: read
   issues: write
+
+concurrency:
+  group: x-post
+  cancel-in-progress: false
 
 jobs:
   post:
@@ -33,6 +50,10 @@ jobs:
       - run: python post.py
         env:
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          CRON_SCHEDULE: ${{ github.event.schedule }}
+          SLOT_HOUR: ${{ inputs.slot_hour }}
+          POST_DATE: ${{ inputs.post_date }}
+          NO_WAIT: ${{ inputs.no_wait || 'false' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}

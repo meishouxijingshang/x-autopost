@@ -33,18 +33,31 @@ def parse_posts(raw: str) -> list[str]:
 def main() -> int:
     import ghapi
 
-    # GitHubの起動は遅れることがあるので、+20分して「どの枠か」を判定
+    # どの投稿枠かを決める
+    # 1) 手動実行で枠が指定されていればそれを使う
+    # 2) 定期実行なら、起動したcron（UTC）から枠を決める（起動が遅れても枠がずれない）
+    # 3) どちらもなければ、今の時刻+20分で判定
     now = datetime.now(JST)
-    probe = now + timedelta(minutes=20)
-    if probe.hour not in SLOT_HOURS:
-        print(f"投稿枠の時間ではありません（現在 {now:%H:%M} JST）")
+    cron = os.environ.get("CRON_SCHEDULE", "").strip()
+    forced = os.environ.get("SLOT_HOUR", "").strip()
+    if forced:
+        hour = int(forced)
+    elif cron:
+        hour = (int(cron.split()[1]) + 9 + 1) % 24  # 15分前起動ぶん +1時間
+    else:
+        hour = (now + timedelta(minutes=20)).hour
+    if hour not in SLOT_HOURS:
+        print(f"投稿枠の時間ではありません（{hour}時, 現在 {now:%H:%M} JST）")
         return 0
-    slot = SLOT_HOURS.index(probe.hour)
-    date_str = probe.strftime("%Y-%m-%d")
+    slot = SLOT_HOURS.index(hour)
+    date_str = os.environ.get("POST_DATE", "").strip() or now.strftime("%Y-%m-%d")
+    probe = now.replace(hour=hour, minute=0, second=0, microsecond=0)
 
     # 分・秒をランダムに決めて待つ
     target = probe.replace(minute=random.randint(0, 59),
-                           second=random.randint(0, 59), microsecond=0)
+                           second=random.randint(0, 59))
+    if os.environ.get("NO_WAIT", "").lower() in ("1", "true", "yes"):
+        target = datetime.now(JST)
     print(f"{date_str} 枠{slot + 1}（{probe.hour}時台）→ {target:%H:%M:%S} に投稿予定")
     wait = (target - datetime.now(JST)).total_seconds()
     if wait > 0 and not DRY_RUN:
@@ -68,6 +81,11 @@ def main() -> int:
         if issue and not DRY_RUN:
             ghapi.comment(issue["number"],
                           f"⏭️ {probe.hour}時台の投稿は、OKがなかったためスキップしました。")
+        return 0
+
+    done_mark = f"✅ {hour}時台に投稿しました"
+    if any(done_mark in c["body"] for c in ghapi.comments(issue["number"])):
+        print("この枠はすでに投稿済みのため、スキップします")
         return 0
 
     if x_weight(text) > 280:

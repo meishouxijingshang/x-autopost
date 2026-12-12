@@ -22,6 +22,7 @@ JST = ZoneInfo("Asia/Tokyo")
 SLOT_HOURS = [8, 10, 12, 18, 21]  # 1番目〜5番目の投稿に対応
 RUN_BUDGET = timedelta(minutes=330)  # 1回の実行で待てる時間（GitHubの上限は6時間）
 LATE_LIMIT = timedelta(minutes=45)   # 予定時刻からこれ以上遅れた枠は投稿しない
+RESEARCH_AFTER = 10                  # この枠の投稿のあとに毎日のリサーチを起動する
 
 
 def env_true(name: str) -> bool:
@@ -129,12 +130,18 @@ def next_slot(now: datetime, handled: set):
     return None
 
 
-def relaunch() -> None:
-    """自分自身（このワークフロー）をもう一度起動する"""
-    workflow = os.environ.get("WORKFLOW_FILE", "x-post.yml")
+def dispatch(workflow: str) -> bool:
     r = subprocess.run(["gh", "workflow", "run", workflow, "--ref", "main"],
                        capture_output=True, text=True)
-    print("次のリレーを起動しました" if r.returncode == 0 else f"リレー起動に失敗: {r.stderr}")
+    if r.returncode != 0:
+        print(f"{workflow} の起動に失敗: {r.stderr}")
+    return r.returncode == 0
+
+
+def relaunch() -> None:
+    """自分自身（このワークフロー）をもう一度起動する"""
+    if dispatch(os.environ.get("WORKFLOW_FILE", "x-post.yml")):
+        print("次のリレーを起動しました")
 
 
 def run_relay() -> int:
@@ -162,6 +169,8 @@ def run_relay() -> int:
                 post_slot(date_str, hour, dry_run=False)
             except Exception as e:  # 1つの枠の失敗でリレーを止めない
                 print(f"{date_str} {hour}時台でエラー: {e}")
+            if hour == RESEARCH_AFTER and dispatch("research.yml"):
+                print("毎日のリサーチを起動しました")
         handled.add((date_str, hour))
 
 

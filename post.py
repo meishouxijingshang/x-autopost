@@ -144,26 +144,45 @@ def relaunch() -> None:
         print("次のリレーを起動しました")
 
 
+SYNC_EVERY = timedelta(minutes=30)  # 投稿キューを読みに行く間隔
+
+
+def try_sync() -> None:
+    try:
+        import sync
+        sync.sync(verbose=False)
+    except Exception as e:  # 取り込みの失敗でリレーを止めない
+        print(f"キューの取り込みに失敗: {e}")
+
+
+def wait_until(t: datetime) -> None:
+    """t まで待つ。待っている間も30分ごとに投稿キューを取り込む"""
+    while True:
+        left = (t - datetime.now(JST)).total_seconds()
+        if left <= 0:
+            return
+        time.sleep(min(left, SYNC_EVERY.total_seconds()))
+        if t - datetime.now(JST) > timedelta(minutes=2):
+            try_sync()
+
+
 def run_relay() -> int:
     start = datetime.now(JST)
+    try_sync()
     deadline = start + RUN_BUDGET
     handled: set = set()
     while True:
         now = datetime.now(JST)
         nxt = next_slot(now, handled)
         if nxt is None or nxt[2] > deadline:
-            wait = (deadline - now).total_seconds()
             if nxt:
                 print(f"次の投稿は {nxt[0]} {nxt[2]:%H:%M:%S}。{deadline:%H:%M} にリレーします")
-            if wait > 0:
-                time.sleep(wait)
+            wait_until(deadline)
             relaunch()
             return 0
         date_str, hour, t = nxt
         print(f"次の投稿: {date_str} {hour}時台 → {t:%H:%M:%S} に投稿予定")
-        wait = (t - datetime.now(JST)).total_seconds()
-        if wait > 0:
-            time.sleep(wait)
+        wait_until(t)
         if not already_handled(date_str, hour):
             try:
                 post_slot(date_str, hour, dry_run=False)

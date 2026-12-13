@@ -3,6 +3,7 @@ import base64
 import hashlib
 import json
 import os
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -44,6 +45,20 @@ def get_file(path: str) -> str | None:
             return None
         raise
     return base64.b64decode(d["content"]).decode("utf-8")
+
+
+def put_file(path: str, text: str, message: str) -> None:
+    """リポジトリのファイルを作成・更新する（main ブランチ）"""
+    sha = None
+    try:
+        sha = _req("GET", f"/repos/{REPO}/contents/{urllib.parse.quote(path)}")["sha"]
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+    data = {"message": message, "content": base64.b64encode(text.encode("utf-8")).decode()}
+    if sha:
+        data["sha"] = sha
+    _req("PUT", f"/repos/{REPO}/contents/{urllib.parse.quote(path)}", data)
 
 
 def find_issue(date_str: str):

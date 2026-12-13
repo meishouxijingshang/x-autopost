@@ -1,0 +1,30 @@
+name: Sync post queue
+
+# 「X投稿キュー」ドキュメントから翌日分の投稿文を取り込み、確認用プレビューを出す。
+# ふだんは投稿リレー（x-post.yml）が30分ごとに同じ処理をしている。
+# これは手動実行と、予備の定期実行（日本時間 18:23 / 20:23）用。
+on:
+  schedule:
+    - cron: "23 9,11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: post-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python sync.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

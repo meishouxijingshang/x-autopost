@@ -27,7 +27,7 @@ on:
         default: true
 
 permissions:
-  contents: read
+  contents: write   # 投稿キューの取り込み（posts/ への保存）
   issues: write
   actions: write
 

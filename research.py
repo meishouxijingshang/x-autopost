@@ -49,9 +49,16 @@ def width(text: str) -> int:
 
 
 def hook_type(text: str) -> str:
+    """一言目の型（2026/12/22からの「話しかける形」の4つの型を先に判定）"""
     h = first_line(text)
+    if re.search(r"[①②③].*[①②③]", h):
+        return "選択式"
+    if re.search(r"(人へ|方へ|あなたへ)[。！!]?$", h):
+        return "呼びかけ"
     if h.endswith(("？", "?")) or re.search(r"(ですか|ますか|ません\?|ない？|しない？)", h):
         return "問いかけ"
+    if re.search(r"(よね|だよね|でしょ|じゃない)[。！!]?$", h):
+        return "代弁"
     if re.match(r"^[0-9０-９]", h) or re.search(r"[0-9０-９]+(円|分|時間|日|件|万|年|歳|割|%)", h):
         return "数字"
     if h.startswith(("「", "『")):
@@ -134,14 +141,16 @@ def summarize(own: list[dict], genre: list[dict], today: str) -> str:
                  f"| {m.get('like_count', 0)} | {m.get('reply_count', 0)} | {p['score']} "
                  f"| {p['hook_type']} | {first_line(p['text'])[:40]} |")
     if own:
-        L += ["", "### 書き出しの型・時間帯ごとの平均表示回数", ""]
+        L += ["", "### 書き出しの型・時間帯ごとの平均（表示回数／返信数）", ""]
         for key, label in (("hook_type", "書き出し"), ("hour", "時間帯")):
             groups: dict = {}
             for p in own:
-                groups.setdefault(p[key], []).append(p["metrics"].get("impression_count", 0))
+                m = p["metrics"]
+                groups.setdefault(p[key], []).append((m.get("impression_count", 0), m.get("reply_count", 0)))
             L.append(f"- {label}: " + "、".join(
-                f"{k}{'時' if key == 'hour' else ''} {sum(v) // len(v)}（{len(v)}件）"
-                for k, v in sorted(groups.items(), key=lambda kv: -sum(kv[1]) / len(kv[1]))))
+                f"{k}{'時' if key == 'hour' else ''} 表示{sum(a for a, _ in v) // len(v)}・"
+                f"返信{sum(b for _, b in v) / len(v):.2f}（{len(v)}件）"
+                for k, v in sorted(groups.items(), key=lambda kv: -sum(a for a, _ in kv[1]) / len(kv[1]))))
     L += ["", f"## 似たジャンルの伸びている投稿（{len(genre)}件・本文は保存しない）", ""]
     top = genre[:15]
     if genre:

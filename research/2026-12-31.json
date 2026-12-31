@@ -1,0 +1,1698 @@
+{
+ "date": "2026-12-31",
+ "own": [
+  {
+   "id": "2135910851735392660",
+   "posted_at": "2026-12-24T10:30:05+09:00",
+   "hour": 10,
+   "text": "イブも普通に仕事って、地味にこたえるよね。\n\n自分も表8枚のうち、木曜の10時でやっと7枚目。\n\n上司は「今日中に終わるよね」って、笑顔で通りすぎていった。\n\n街はクリスマスなのに、こっちは同じ数字とにらめっこ🎄\n\nみんなは今日、定時で帰れそう？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 13,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "代弁",
+   "hook_len": 21,
+   "length": 117,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "上司・職場"
+   ]
+  },
+  {
+   "id": "2135933931769803019",
+   "posted_at": "2026-12-24T12:01:47+09:00",
+   "hour": 12,
+   "text": "イブの昼ごはん、いつもより高くなってない？\n\n「限定」って書いてあると、つい手が伸びるよね。\n\n自分はコンビニのチキンと飲み物で780円、いつもの倍。\n\n副業のテスト記事1本の報酬が1,000円なの、レジで思い出した🍗\n\nみんなの今日の昼ごはん、いくらだった？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 34,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 4,
+   "hook_type": "問いかけ",
+   "hook_len": 21,
+   "length": 122,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "id": "2136034259005562953",
+   "posted_at": "2026-12-24T18:40:27+09:00",
+   "hour": 18,
+   "text": "値下げボタンの前で固まってる人へ。\n\n迷ってる時間って、売れない時間より長いよね。\n\n自分は今日、300円のソフトを280円に下げた。\n\n手元に残るのは22円、それでもいいねは8から11に増えた🏷️\n\nみんなは値下げ、すぐできる派？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 35,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "呼びかけ",
+   "hook_len": 17,
+   "length": 106,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "お金・給料",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2136076792347893798",
+   "posted_at": "2026-12-24T21:29:28+09:00",
+   "hour": 21,
+   "text": "イブの夜、結局いつもどおりゲームしてない？\n\n特別な日ほど、いつもの夜に戻っちゃうよね。\n\n自分も夕飯のケーキのあと、弟とレースゲームで2時間。\n\n本文は寝る前の5分で、30字だけ足した🎮\n\nみんなのイブはどんな夜？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 30,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "score": 7,
+   "hook_type": "問いかけ",
+   "hook_len": 21,
+   "length": 102,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "夜・帰宅後",
+    "家族",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2136601875277312495",
+   "posted_at": "2026-12-26T08:15:57+09:00",
+   "hour": 8,
+   "text": "休みの初日、平日の疲れがドッと来てない？\n\n気がゆるんだ瞬間に、体が重くなるよね。\n\n自分は目覚ましを切って寝たのに、起きたら肩も腰もバキバキ。\n\n布団から出られたのは、7時50分だった🫠\n\nみんなは今朝、何時に起きた？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 9,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "問いかけ",
+   "hook_len": 20,
+   "length": 105,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "朝"
+   ]
+  },
+  {
+   "id": "2136638646463734127",
+   "posted_at": "2026-12-26T10:42:04+09:00",
+   "hour": 10,
+   "text": "休みの午前、気づいたら動画で終わってない？\n\n起きてすぐ見る1本が、いちばん止まらないよね。\n\n自分は朝ごはんのあとショートを見始めて、気づいたら1時間40分。\n\n副業の下書きは、まだ1回も開いてない⏳\n\nみんなは今日、何分見た？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 12,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "問いかけ",
+   "hook_len": 21,
+   "length": 109,
+   "lines": 5,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "朝",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2136662676663128158",
+   "posted_at": "2026-12-26T12:17:34+09:00",
+   "hour": 12,
+   "text": "休みに入っても、仕事のこと頭から抜けないよね。\n\n休みの日くらい、忘れたいのにね。\n\n自分はカップ麺を待つ3分で、来年1月分の表3枚を思い出した。\n\n給料は1円も増えないのに、休みの日まで考えてるのがくやしい😑\n\nみんなは休みの日、仕事のこと考えちゃう派？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 16,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "score": 4,
+   "hook_type": "代弁",
+   "hook_len": 23,
+   "length": 122,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "お金・給料"
+   ]
+  },
+  {
+   "id": "2136756015857107031",
+   "posted_at": "2026-12-26T18:28:27+09:00",
+   "hour": 18,
+   "text": "売れたあとの発送、つい後回しにしちゃう人へ。\n\n一度ほっとすると、腰が重くなるよね。\n\n自分は昨日売れた280円のソフトを、昼すぎにコンビニから送った。\n\n前は25分かかった梱包が、今回は5分📦\n\nみんなは売れたら、その日のうちに送る派？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 88,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 5,
+   "hook_type": "呼びかけ",
+   "hook_len": 22,
+   "length": 112,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "お金・給料"
+   ]
+  },
+  {
+   "id": "2136800561655644663",
+   "posted_at": "2026-12-26T21:25:28+09:00",
+   "hour": 21,
+   "text": "休みの初日の夜、何してる？①ゲーム ②アニメ ③副業\n\nその日の疲れ方で、だいたい決まるよね。\n\n自分は昨日決めた「ゲームの前に10分」を、さっきやっと守れた。\n\n午前は0字だったのに、10分で副業の記事の本文が70字ふえた📝\n\n①〜③で教えて！",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 15,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "選択式",
+   "hook_len": 25,
+   "length": 115,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "疲れ",
+    "夜・帰宅後",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "id": "2136961359233404940",
+   "posted_at": "2026-12-27T08:04:25+09:00",
+   "hour": 8,
+   "text": "休みの日の朝って、平日より何もできないよね。\n\n時間はあるのに、逆に体が動かない。\n\n自分は平日なら行きの電車で副業の記事を40字書けるのに、今朝は布団でスマホを1時間さわって0字🙃\n\n電車の45分って、意外と強かったのかも。\n\nみんなは休みの朝、平日より進む派？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 10,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "代弁",
+   "hook_len": 22,
+   "length": 125,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "通勤",
+    "朝",
+    "ライター・ブログ",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137000133304664539",
+   "posted_at": "2026-12-27T10:38:29+09:00",
+   "hour": 10,
+   "text": "休みの日の副業、どこでやる？①布団 ②リビング ③外\n\n家だと、場所ひとつで進み方が変わるよね。\n\n自分は今日②にしたけど、テレビの音に負けて15分で2行。\n\n部屋に戻ったら、5分で3行書けた📺\n\n①〜③で教えて！",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 12,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 3,
+   "hook_type": "選択式",
+   "hook_len": 25,
+   "length": 100,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業"
+   ]
+  },
+  {
+   "id": "2137029345726066857",
+   "posted_at": "2026-12-27T12:34:34+09:00",
+   "hour": 12,
+   "text": "年末のセール、カートに入れたまま止まってない？\n\n欲しいのに、給料のこと考えると押せないよね。\n\n自分は昼ごはんのあと、ゲーム2本・4,800円の画面で30分固まった。\n\n結局、副業で最初の報酬が入るまで待つことにした🛒\n\nみんなのカートには、今なに入ってる？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 17,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "問いかけ",
+   "hook_len": 23,
+   "length": 122,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料"
+   ]
+  },
+  {
+   "id": "2137119227094225318",
+   "posted_at": "2026-12-27T18:31:44+09:00",
+   "hour": 18,
+   "text": "フリマの評価が来るまで、ソワソワしてる人へ。\n\n送ったあとって、通知が鳴るたびドキッとするよね。\n\n自分は昨日送った280円のソフト、夕方に受け取り評価がついた。\n\n「丁寧な梱包でした」の一言、手元に残る22円よりうれしかった💌\n\nみんなは評価のコメント、なんて書く派？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 8,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "呼びかけ",
+   "hook_len": 22,
+   "length": 129,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "お金・給料"
+   ]
+  },
+  {
+   "id": "2137161485826613379",
+   "posted_at": "2026-12-27T21:19:39+09:00",
+   "hour": 21,
+   "text": "明日も休みの夜、つい夜ふかししない？\n\n休みが続くと、寝る時間がどんどんずれるよね。\n\n自分は昨日、副業の記事を10分書いたあと、ゲームで気づいたら1時半。\n\n今日は先に0時のアラームをかけて、その前に副業の記事を10分だけ⏰\n\nみんなは休みの夜、何時に寝てる？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 15,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 3,
+   "hook_type": "問いかけ",
+   "hook_len": 18,
+   "length": 124,
+   "lines": 5,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "ライター・ブログ",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137325707520803140",
+   "posted_at": "2026-12-28T08:12:12+09:00",
+   "hour": 8,
+   "text": "休みなのに、平日と同じ時間に目が覚めない？\n\n体だけ、まだ出勤モードのままだよね。\n\n自分は今朝も6時半に起きたから、通勤と同じ45分だけ副業の記事を開いてみた。\n\n昨日の朝は0字だったのに、今日は60字進んだ⏱️\n\nみんなの体、もう休みモードになった？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 9,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "問いかけ",
+   "hook_len": 21,
+   "length": 120,
+   "lines": 5,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "通勤",
+    "朝",
+    "ライター・ブログ",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137357051277738182",
+   "posted_at": "2026-12-28T10:16:45+09:00",
+   "hour": 10,
+   "text": "大掃除、どこまで進んだ？①まだ0 ②半分 ③終わった\n\n手をつけると、思い出の物で止まるよね。\n\n自分は朝から2時間やって、まだ②。\n\n押し入れから昔のゲームソフト4本と、半分で止めた副業の入門書が出てきた🧹\n\n①〜③で教えて！",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 7,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "選択式",
+   "hook_len": 25,
+   "length": 108,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "朝",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137393072786772051",
+   "posted_at": "2026-12-28T12:39:54+09:00",
+   "hour": 12,
+   "text": "休みに見ようと思ってたアニメ、たまる一方だよね。\n\n時間はあるはずなのに、なぜか減らない。\n\n自分は休み前にリストに入れた12話のうち、3日で見たのは2話だけ。\n\n副業でアニメの記事も書きたいのに、本人がいちばん見てない🥲\n\nみんなは休みに入って、何話見られた？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 7,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "代弁",
+   "hook_len": 24,
+   "length": 125,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "ライター・ブログ",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137485004901114243",
+   "posted_at": "2026-12-28T18:45:12+09:00",
+   "hour": 18,
+   "text": "大掃除で出てきた物、売るか迷ってる人へ。\n\n迷ってるうちに、また押し入れに戻しちゃうよね。\n\n自分は午前に出てきたソフト4本のうち、弟が1本抜いて、2本をフリマに出品した。\n\n1本目が売れた勢いで、写真と説明は2本で20分📸\n\nみんなは出てきた物、売る派？とっとく派？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 11,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 3,
+   "hook_type": "呼びかけ",
+   "hook_len": 20,
+   "length": 127,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "家族"
+   ]
+  },
+  {
+   "id": "2137519019657965947",
+   "posted_at": "2026-12-28T21:00:22+09:00",
+   "hour": 21,
+   "text": "休みに入って、副業が進んだ時間ってある？\n\n休みって、時間はあるのに意外と進まないよね。\n\n自分は3日で、進む時間がはっきりした。\n\n①朝の45分\n②自分の部屋の5分\n③ゲームの前の10分\n\nリビングと布団は、ほぼ進まなかった😇\n\nみんなはどこがいちばん進む？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 5,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "問いかけ",
+   "hook_len": 20,
+   "length": 121,
+   "lines": 8,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "朝",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137724179944227303",
+   "posted_at": "2026-12-29T10:35:36+09:00",
+   "hour": 10,
+   "text": "年末の買い出し、どれ担当？①荷物持ち ②留守番 ③逃げる\n\nこの時期のスーパー、行くだけで疲れるよね。\n\n自分は①で、1時間・袋4つ。\n\nレジの列で待ってる間に、副業の記事の見出しを1つ考えた🛒\n\n①〜③で教えて！",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "選択式",
+   "hook_len": 27,
+   "length": 101,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "疲れ",
+    "ライター・ブログ",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137747505047863527",
+   "posted_at": "2026-12-29T12:08:17+09:00",
+   "hour": 12,
+   "text": "休みの昼ごはんのあと、そのまま横になってない？\n\nお腹いっぱいだと、もう動ける気がしないよね。\n\n自分は昨日「15分だけ」って横になって、起きたら16時。\n\nその時間で、副業の記事なら30分はさわれた計算😇\n\nみんなの「15分だけ」、何分で済んでる？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 5,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "問いかけ",
+   "hook_len": 23,
+   "length": 117,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "朝",
+    "ライター・ブログ",
+    "習慣・時間"
+   ]
+  },
+  {
+   "id": "2137845142136467828",
+   "posted_at": "2026-12-29T18:36:15+09:00",
+   "hour": 18,
+   "text": "副業の返事待ちで、手が止まってる人へ。\n\n待ってる間って、何を書いても無駄な気がするよね。\n\n自分は副業のテスト記事を送って16日、返事はまだ。\n\nだから練習の記事を書き続けて、今日やっと1本・1,500字書き上げた📄\n\nみんなは待ってる間、何してる？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "呼びかけ",
+   "hook_len": 19,
+   "length": 118,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "id": "2137883572836958658",
+   "posted_at": "2026-12-29T21:08:58+09:00",
+   "hour": 21,
+   "text": "休みの夜、明日の予定って決めてる？\n\n何も決めないと、次の日がまるごと溶けるよね。\n\n自分は予定なしで寝た日、昼まで何もしなかった。\n\n今日はスマホのメモに「朝に記事を見直す・10分」だけ書いた🗒️\n\nみんなは明日、何する予定？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 4,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 3,
+   "hook_type": "問いかけ",
+   "hook_len": 17,
+   "length": 109,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "朝",
+    "夜・帰宅後",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "id": "2138057039381242185",
+   "posted_at": "2026-12-30T08:38:16+09:00",
+   "hour": 8,
+   "text": "休みの朝ごはん、どれ？①食べない ②昼と一緒 ③食べる\n\n平日のリズム、休みだとすぐくずれるよね。\n\n自分は休みに入ってから、ちゃんと食べたのは1回だけ。\n\n②の日は、朝の副業も一緒に昼までずれる🍙\n\n①〜③で教えて！",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 1,
+   "hook_type": "選択式",
+   "hook_len": 26,
+   "length": 104,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "朝"
+   ]
+  },
+  {
+   "id": "2138086299068457392",
+   "posted_at": "2026-12-30T10:34:32+09:00",
+   "hour": 10,
+   "text": "休みのほうが、お金って減るよね。\n\n出かけてないのに、なぜか財布が軽い。\n\n自分は休みに入って5日で、外食とコンビニに5,600円。\n\n平日なら弁当で済む昼が、毎回600円こえてた😵\n\nみんなは休み中、何にいちばん使った？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "代弁",
+   "hook_len": 16,
+   "length": 103,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "お金・給料"
+   ]
+  },
+  {
+   "id": "2138112379691098114",
+   "posted_at": "2026-12-30T12:18:10+09:00",
+   "hour": 12,
+   "text": "休み、あと何日残ってる？\n\n半分すぎると、急に短く感じるよね。\n\n自分はカレンダーを見たら、残り5日。\n\nなのに副業の練習記事は、まだ1本と書きかけが1本😑\n\nみんなはあと何日？数字だけでもOK。",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 7,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "問いかけ",
+   "hook_len": 12,
+   "length": 92,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "id": "2138199860000034988",
+   "posted_at": "2026-12-30T18:05:47+09:00",
+   "hour": 18,
+   "text": "売れた通知に、まだ慣れない人へ。\n\n鳴るたびに、ちょっと手がふるえるよね。\n\n自分は一昨日出したソフト2本のうち、1本が450円で売れた。\n\n手数料と送料を引いて手元に約170円、前回の22円の7倍以上📦\n\nみんなは初めて売れた日のこと、覚えてる？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "呼びかけ",
+   "hook_len": 16,
+   "length": 115,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "お金・給料"
+   ]
+  },
+  {
+   "id": "2138256114210984328",
+   "posted_at": "2026-12-30T21:49:19+09:00",
+   "hour": 21,
+   "text": "年末の夜って、なんかソワソワするよね。\n\n家にいても、落ち着いて座っていられない。\n\n自分は昨日の夜、副業の記事を開いたのに、外の音が気になって15分で1文。\n\nそれでも、1文進んだ夜は寝る前の気分がちがう🌙\n\nみんなの今夜は、何してる？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "代弁",
+   "hook_len": 19,
+   "length": 113,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "id": "2138423442835919006",
+   "posted_at": "2026-12-31T08:54:13+09:00",
+   "hour": 8,
+   "text": "大晦日の朝って、なんか焦るよね。\n\n今年のうちに終わらせたいこと、急に思い出す。\n\n自分は朝ごはんの前に、副業の練習記事の2本目を15分だけ書いた。\n\n今年中にあと200字が目標✍️\n\nみんなは今年中に、終わらせたいことある？",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "代弁",
+   "hook_len": 16,
+   "length": 106,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "朝",
+    "ライター・ブログ",
+    "習慣・時間",
+    "気持ち"
+   ]
+  }
+ ],
+ "genre": [
+  {
+   "url": "https://x.com/i/web/status/2136374683603972331",
+   "hour": 17,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 769,
+    "like_count": 60,
+    "quote_count": 1,
+    "reply_count": 38,
+    "retweet_count": 11
+   },
+   "score": 160,
+   "hook_type": "感情・場面",
+   "hook_len": 13,
+   "length": 136,
+   "lines": 6,
+   "emoji": 8,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137020648438522237",
+   "hour": 12,
+   "metrics": {
+    "bookmark_count": 3,
+    "impression_count": 4712,
+    "like_count": 35,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 7
+   },
+   "score": 70,
+   "hook_type": "感情・場面",
+   "hook_len": 21,
+   "length": 132,
+   "lines": 8,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "お金・給料",
+    "疲れ",
+    "通勤",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137465035001868686",
+   "hour": 17,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 759,
+    "like_count": 31,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 0
+   },
+   "score": 49,
+   "hook_type": "感情・場面",
+   "hook_len": 25,
+   "length": 151,
+   "lines": 9,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "上司・職場",
+    "気持ち"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136405591790936108",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 4,
+    "impression_count": 2883,
+    "like_count": 32,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "score": 44,
+   "hook_type": "数字",
+   "hook_len": 13,
+   "length": 108,
+   "lines": 6,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "朝",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137886217358512264",
+   "hour": 21,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 337,
+    "like_count": 22,
+    "quote_count": 0,
+    "reply_count": 9,
+    "retweet_count": 0
+   },
+   "score": 40,
+   "hook_type": "感情・場面",
+   "hook_len": 9,
+   "length": 142,
+   "lines": 3,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137482379975684112",
+   "hour": 18,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 356,
+    "like_count": 33,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "score": 37,
+   "hook_type": "感情・場面",
+   "hook_len": 15,
+   "length": 54,
+   "lines": 3,
+   "emoji": 1,
+   "has_number": false,
+   "themes": [
+    "疲れ",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137310806597603418",
+   "hour": 7,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 598,
+    "like_count": 13,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 0
+   },
+   "score": 21,
+   "hook_type": "感情・場面",
+   "hook_len": 24,
+   "length": 109,
+   "lines": 7,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "疲れ",
+    "通勤",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137533514681929900",
+   "hour": 21,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 361,
+    "like_count": 19,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 19,
+   "hook_type": "感情・場面",
+   "hook_len": 45,
+   "length": 148,
+   "lines": 3,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2138026029545373756",
+   "hour": 6,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 371,
+    "like_count": 15,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 17,
+   "hook_type": "感情・場面",
+   "hook_len": 19,
+   "length": 122,
+   "lines": 4,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136703564319744159",
+   "hour": 15,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 154,
+    "like_count": 10,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 0
+   },
+   "score": 16,
+   "hook_type": "感情・場面",
+   "hook_len": 28,
+   "length": 95,
+   "lines": 4,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137473647849926724",
+   "hour": 18,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 223,
+    "like_count": 7,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 0
+   },
+   "score": 15,
+   "hook_type": "問いかけ",
+   "hook_len": 35,
+   "length": 74,
+   "lines": 3,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "副業",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136005656649814050",
+   "hour": 16,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 375,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 2
+   },
+   "score": 12,
+   "hook_type": "数字",
+   "hook_len": 13,
+   "length": 136,
+   "lines": 9,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137139437306073446",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 242,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 0
+   },
+   "score": 11,
+   "hook_type": "感情・場面",
+   "hook_len": 40,
+   "length": 77,
+   "lines": 2,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137840064675840242",
+   "hour": 18,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 124,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 3,
+    "retweet_count": 0
+   },
+   "score": 8,
+   "hook_type": "セリフ",
+   "hook_len": 22,
+   "length": 123,
+   "lines": 5,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136070635923341631",
+   "hour": 21,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 45,
+    "like_count": 4,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 6,
+   "hook_type": "感情・場面",
+   "hook_len": 14,
+   "length": 72,
+   "lines": 4,
+   "emoji": 1,
+   "has_number": false,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "ライター・ブログ"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136375717013467299",
+   "hour": 17,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 250,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 5,
+   "hook_type": "感情・場面",
+   "hook_len": 5,
+   "length": 29,
+   "lines": 2,
+   "emoji": 1,
+   "has_number": false,
+   "themes": [
+    "疲れ",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137855032666227090",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 14,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 4,
+   "hook_type": "数字",
+   "hook_len": 15,
+   "length": 98,
+   "lines": 4,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間",
+    "気持ち"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136803107678151105",
+   "hour": 21,
+   "metrics": {
+    "bookmark_count": 1,
+    "impression_count": 439,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 4,
+   "hook_type": "感情・場面",
+   "hook_len": 139,
+   "length": 139,
+   "lines": 1,
+   "emoji": 3,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136031588085551469",
+   "hour": 18,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 85,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 3,
+   "hook_type": "感情・場面",
+   "hook_len": 67,
+   "length": 67,
+   "lines": 1,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "疲れ",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137706973567324654",
+   "hour": 9,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 59,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "感情・場面",
+   "hook_len": 11,
+   "length": 120,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136886007593382243",
+   "hour": 3,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 22,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "感情・場面",
+   "hook_len": 11,
+   "length": 98,
+   "lines": 5,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137822176409510074",
+   "hour": 17,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 30,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "数字",
+   "hook_len": 9,
+   "length": 102,
+   "lines": 4,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136764538380828783",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 6,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "score": 2,
+   "hook_type": "感情・場面",
+   "hook_len": 97,
+   "length": 97,
+   "lines": 1,
+   "emoji": 1,
+   "has_number": false,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "休日",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136372625140248865",
+   "hour": 17,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 42,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 1,
+   "hook_type": "感情・場面",
+   "hook_len": 12,
+   "length": 109,
+   "lines": 4,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137731579581448270",
+   "hour": 11,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 35,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 1,
+   "hook_type": "まとめ・リスト",
+   "hook_len": 13,
+   "length": 117,
+   "lines": 7,
+   "emoji": 1,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137318576415768890",
+   "hour": 7,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 29,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 79,
+   "length": 79,
+   "lines": 1,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136870908145090875",
+   "hour": 2,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 17,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "数字",
+   "hook_len": 15,
+   "length": 130,
+   "lines": 3,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "お金・給料",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137761778297975176",
+   "hour": 13,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 22,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 11,
+   "length": 109,
+   "lines": 4,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136059162786435288",
+   "hour": 20,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 15,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "数字",
+   "hook_len": 131,
+   "length": 131,
+   "lines": 1,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137783170070143144",
+   "hour": 14,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "問いかけ",
+   "hook_len": 83,
+   "length": 83,
+   "lines": 1,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136901106898964830",
+   "hour": 4,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 26,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 16,
+   "length": 113,
+   "lines": 3,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136042666735599778",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 9,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 21,
+   "length": 127,
+   "lines": 5,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "副業",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137813932068966864",
+   "hour": 16,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 18,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 116,
+   "length": 138,
+   "lines": 3,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "副業",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137949053120115047",
+   "hour": 1,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 41,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 48,
+   "length": 48,
+   "lines": 1,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "副業",
+    "疲れ"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2138183366726017529",
+   "hour": 17,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 19,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "数字",
+   "hook_len": 6,
+   "length": 47,
+   "lines": 4,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "副業"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136301036239471069",
+   "hour": 12,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 12,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 18,
+   "length": 135,
+   "lines": 6,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "上司・職場",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136053910028878095",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 33,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 5,
+   "length": 100,
+   "lines": 4,
+   "emoji": 0,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "習慣・時間"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2137502569945600195",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 32,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 22,
+   "length": 99,
+   "lines": 2,
+   "emoji": 2,
+   "has_number": true,
+   "themes": [
+    "疲れ",
+    "夜・帰宅後",
+    "上司・職場"
+   ]
+  },
+  {
+   "url": "https://x.com/i/web/status/2136412582655545624",
+   "hour": 19,
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 8,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "score": 0,
+   "hook_type": "感情・場面",
+   "hook_len": 28,
+   "length": 82,
+   "lines": 2,
+   "emoji": 0,
+   "has_number": false,
+   "themes": [
+    "お金・給料",
+    "疲れ",
+    "上司・職場"
+   ]
+  }
+ ]
+}
